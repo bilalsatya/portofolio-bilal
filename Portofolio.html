@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Bilal</title>
+  <!-- Font Awesome buat ikon sosial media -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- AOS CSS (animasi scroll) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #1e293b;
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 4px solid #38bdf8;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #cbd5e1;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #1e293b;
+    }
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+    .btn-cv {
+      display: inline-block;
+      background: #38bdf8;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      margin-top: 20px;
+      transition: background 0.3s;
+    }
+    .btn-cv:hover {
+      background: #0ea5e9;
+    }
+    .contact {
+      text-align: center;
+      padding: 40px;
+      background: #1e293b;
+      color: white;
+    }
+    .contact a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .social-icons {
+      margin-top: 15px;
+    }
+    .social-icons a {
+      margin: 0 10px;
+      font-size: 1.5em;
+      color: #38bdf8;
+      transition: color 0.3s;
+    }
+    .social-icons a:hover {
+      color: #0ea5e9;
+    }
+    footer {
+      background: #0f172a;
+      color: #94a3b8;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header data-aos="fade-down">
+    <img src="2112500273.jpg" alt="Foto Bilal">
+    <h1>Bilal Satya Ramadhan</h1>
+    <p>S1 Sistem Informasi Universitas Budi Luhur | Web Developer Pemula</p>
+    <!-- Tombol Download CV -->
+    <a href="CV-Bilal.pdf" download class="btn-cv"><i class="fa-solid fa-download"></i> Download CV</a>
+  </header>
+
+  <!-- Tentang Saya -->
+  <section data-aos="fade-up">
+    <h2>Tentang Saya</h2>
+    <p style="text-align:center;">
+      Halo, saya Bilal! Saya seorang Fresh Graduated. 
+      Portofolio ini saya buat untuk menampilkan proyek-proyek kecil dan keterampilan saya di bidang teknologi.
+    </p>
+  </section>
+
+  <!-- Skill -->
+  <section data-aos="fade-right">
+    <h2>Keahlian</h2>
+    <div class="skills">
+      <div class="card" data-aos="zoom-in">HTML & CSS</div>
+      <div class="card" data-aos="zoom-in">JavaScript</div>
+      <div class="card" data-aos="zoom-in">Python</div>
+      <div class="card" data-aos="zoom-in">PHP / Laravel</div>
+      <div class="card" data-aos="zoom-in">Wordpress</div>
+      <div class="card" data-aos="zoom-in">Adobe</div>
+    </div>
+  </section>
+
+  <!-- Proyek -->
+  <section data-aos="fade-left">
+    <h2>Project</h2>
+    <div class="projects">
+      <div class="card" data-aos="flip-left">
+        <h3>cisimplecommerce</h3>
+        <p>E-Commerce Sederhana.</p>
+      </div>
+      <div class="card" data-aos="flip-left">
+        <h3>Kalkulator Online</h3>
+        <p>Aplikasi web sederhana dengan HTML, CSS, dan JavaScript.</p>
+      </div>
+      <div class="card" data-aos="flip-left">
+        <h3>Website E-Commerce</h3>
+        <p>Membuat Toko Online menggunakan Wordpress.</p>
+      </div>
+      <div class="card" data-aos="flip-left">
+        <h3>Artikel Optimasi Mesin Pencari</h3>
+        <p>Mengelola konten situs web, termasuk deskripsi produk, unggahan gambar, dan optimisasi SEO.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <div class="contact" data-aos="fade-up">
+    <h2>Kontak</h2>
+    <p>Email: <a href="mailto:bilalsatya625@gmail.com">bilalsatya625@gmail.com</a></p>
+    <p>WhatsApp: <a href="https://wa.me/6285771230106" target="_blank">Chat Saya</a></p>
+    <p>LinkedIn: <a href="#">linkedin.com/in/bilal</a></p>
+
+    <!-- Ikon Sosial Media -->
+    <div class="social-icons">
+      <a href="https://github.com/username" target="_blank"><i class="fa-brands fa-github"></i></a>
+      <a href="https://instagram.com/username" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://linkedin.com/in/bilal" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Bilal Satya Ramadhan. All Rights Reserved.
+  </footer>
+
+  <!-- AOS JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000, // durasi animasi 1 detik
+      once: true      // animasi hanya jalan sekali
+    });
+  </script>
+
+</body>
+</html>
